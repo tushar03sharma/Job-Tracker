@@ -1,5 +1,5 @@
 
-import JobCard from "./compnonents/JobCard";
+import JobCard from "./src/compnonents/JobCard";
 
 function App() {
   return (
